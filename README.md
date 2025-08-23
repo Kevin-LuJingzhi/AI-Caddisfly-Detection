@@ -63,7 +63,7 @@ flowchart TD
 
 ```bash
 # Clone repository
-git clone https://github.com/your-username/AI-Caddisfly-Detection.git
+git clone https://github.com/Kevin-LuJingzhi/AI-Caddisfly-Detection.git
 cd AI-Caddisfly-Detection
 
 # Install dependencies
@@ -215,15 +215,15 @@ flake8 src/
 ## 🏛️ Academic Context
 
 ### Institution Affiliations
-- **Imperial College London** - Department of Earth Science and Engineering
-- **Natural History Museum, London** - Earth Sciences Department
-- **Environmental Change Research Centre (ECRC)** - UCL
+- **Imperial College London** - Department of Life Sciences
+- **Natural History Museum, London** - Life Sciences Department, Insects Division
+- **University of Southampton** - PhD research collaboration
 
 ### Research Applications
-- Paleoenvironmental reconstruction using sediment cores
-- Climate change studies through fossil analysis
-- Biodiversity assessment in museum collections
-- Automated digitization of natural history specimens
+- Automated morphometric analysis for taxonomic research
+- Computer vision applications in biodiversity studies
+- Museum specimen digitization and analysis
+- Taxonomic classification using AI-powered morphometrics
 
 ## 📖 Citation
 
@@ -231,31 +231,35 @@ If you use this work in your research, please cite:
 
 ```bibtex
 @mastersthesis{lu2024caddisfly,
-  title={AI-Powered Detection and Morphometric Analysis of Fossil Caddisfly Larvae: 
-         A Novel Two-Stage Deep Learning Approach for Paleoenvironmental Research},
+  title={AI-Powered Detection and Morphometric Analysis of Caddisfly Larvae: 
+         A Novel Two-Stage Deep Learning Approach for Taxonomy and Biodiversity Research},
   author={Lu, Jingzhi},
   year={2024},
   school={Imperial College London},
-  department={Department of Earth Science and Engineering},
+  department={Department of Life Sciences},
+  program={Taxonomy, Biodiversity and Evolution},
   type={MSc Thesis},
-  url={https://github.com/your-username/AI-Caddisfly-Detection}
+  url={https://github.com/Kevin-LuJingzhi/AI-Caddisfly-Detection}
 }
 ```
 
 ## 🙏 Acknowledgments
 
 Special thanks to:
-- **Natural History Museum, London** for specimen access
+- **Natural History Museum, London** for specimen access and collaboration
+- **Ben Price** (Senior Curator of Small Orders, NHM Insects Division) for taxonomic expertise and supervision
+- **Jack Hollister** (PhD student, University of Southampton) for computer vision guidance and supervision
 - **Malcolm Greenwood** for manual validation data
-- **Imperial College London HPC** for computational resources
-- **Dr. Anson Mackay & Dr. Peter Fitch** for supervision
+- **Imperial College London** for computational resources and academic support
 
 ## 📞 Contact
 
 - **Author**: Jingzhi Lu
-- **Institution**: Imperial College London
-- **Email**: [contact@example.com]
-- **GitHub**: [@your-username](https://github.com/your-username)
+- **Institution**: Imperial College London - Department of Life Sciences
+- **Program**: MSc Taxonomy, Biodiversity and Evolution
+- **Email**: lujingzhi1027@gmail.com
+- **GitHub**: [@Kevin-LuJingzhi](https://github.com/Kevin-LuJingzhi)
+- **Supervisors**: Ben Price (NHM) & Jack Hollister (University of Southampton)
 
 ## 📄 License
 
@@ -264,7 +268,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <p align="center">
-  <i>🔬 Advancing paleoenvironmental research through AI • 🌿 Open science for climate studies • 🤖 Automated analysis for biodiversity research</i>
+  <i>🔬 Advancing taxonomic research through AI • 🌿 Open science for biodiversity studies • 🤖 Automated morphometrics for museum collections</i>
 </p>
 
 ---
