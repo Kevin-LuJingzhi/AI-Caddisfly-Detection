@@ -1,0 +1,6 @@
+Version,Method,Precision,Recall,F1_Score,IoU,AM_Detection_Rate,Speed_seconds,Key_Innovation
+V1,YOLO Baseline,0.915,0.316,0.470,0.612,0.227,10.2,Baseline YOLOv8n model
+V2,YOLO B71 Optimized,0.535,0.771,0.632,0.651,0.530,8.5,Grid search optimization (B71 config)
+V3,YOLO + SAM Integration,0.720,0.790,0.754,0.723,0.455,6.3,Segment Anything Model integration
+V4,Mask R-CNN,0.850,0.875,0.862,0.824,0.500,3.2,ResNet-50-FPN backbone
+V5,Two-Stage Detection,0.976,0.965,0.970,0.944,1.000,0.8,Specialized two-stage architecture

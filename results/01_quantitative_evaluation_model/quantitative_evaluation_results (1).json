@@ -1,0 +1,213 @@
+{
+  "timestamp": "2025-08-02 18:18:05",
+  "evaluation_type": "two_stage_quantitative",
+  "summary": {
+    "total_images": 247,
+    "overall_precision": 0.9764947058019017,
+    "overall_recall": 0.9647911330117545,
+    "overall_f1": 0.9706076403115719,
+    "overall_accuracy": 0.9889795386410035,
+    "mean_precision": 0.9774023076316477,
+    "mean_recall": 0.9650162997159005,
+    "mean_f1": 0.9705180092395931,
+    "mean_iou": 0.9439292504810273,
+    "std_precision": 0.026311796591636016,
+    "std_recall": 0.037789689883309475,
+    "std_f1": 0.028248723567651072,
+    "std_iou": 0.04420022708723538
+  },
+  "pixel_metrics": {
+    "tp": 753795456,
+    "fp": 18144680,
+    "fn": 27508839,
+    "tn": 3343165160
+  },
+  "instance_metrics": {
+    "detected": 247,
+    "missed": 0,
+    "false_positive": 0,
+    "detection_rate": 0
+  },
+  "per_image_results": [
+    {
+      "image_name": "(11)10X1X.jpg",
+      "pixel_precision": 0.9945747736768802,
+      "pixel_recall": 0.9619603467378026,
+      "pixel_f1": 0.9779957274062162,
+      "pixel_iou": 0.9569389812080955,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(32)10X1X_1.jpg",
+      "pixel_precision": 0.995233980858338,
+      "pixel_recall": 0.9676250866242946,
+      "pixel_f1": 0.9812353651804007,
+      "pixel_iou": 0.9631619823102279,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(75)10X1X_1.jpg",
+      "pixel_precision": 0.9899317609969174,
+      "pixel_recall": 0.9506637522535895,
+      "pixel_f1": 0.9699004619545872,
+      "pixel_iou": 0.9415599426390855,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(52)10X1X_1.jpg",
+      "pixel_precision": 0.9896798977286216,
+      "pixel_recall": 0.9725159053385268,
+      "pixel_f1": 0.9810228319013014,
+      "pixel_iou": 0.9627525155757749,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(60)4X1X_1.jpg",
+      "pixel_precision": 0.952472437814687,
+      "pixel_recall": 0.9334017283450162,
+      "pixel_f1": 0.9428406577811221,
+      "pixel_iou": 0.8918623902071264,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(10)10X1X.jpg",
+      "pixel_precision": 0.9944557540551415,
+      "pixel_recall": 0.9753865344153893,
+      "pixel_f1": 0.9848288436638446,
+      "pixel_iou": 0.9701111359567988,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(17)10X1X.jpg",
+      "pixel_precision": 0.9851981196659609,
+      "pixel_recall": 0.9797219000971131,
+      "pixel_f1": 0.9824523787870231,
+      "pixel_iou": 0.9655099754602953,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(82)4X1X_1.jpg",
+      "pixel_precision": 0.9843693198167421,
+      "pixel_recall": 0.9854849283433922,
+      "pixel_f1": 0.9849268081728405,
+      "pixel_iou": 0.9703012709851448,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(49)10X1X_1.jpg",
+      "pixel_precision": 0.9802138991334005,
+      "pixel_recall": 0.9685287556226997,
+      "pixel_f1": 0.974336293871052,
+      "pixel_iou": 0.9499568796758779,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(21)10X1X.jpg",
+      "pixel_precision": 0.9813803647035195,
+      "pixel_recall": 0.9692497950674507,
+      "pixel_f1": 0.9752773611208699,
+      "pixel_iou": 0.951747647722173,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(35)10X1X_1.jpg",
+      "pixel_precision": 0.9701826917298586,
+      "pixel_recall": 0.9740755742857121,
+      "pixel_f1": 0.9721252357543034,
+      "pixel_iou": 0.945762333670771,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(30)10X1X_1.jpg",
+      "pixel_precision": 0.9965355311991266,
+      "pixel_recall": 0.9727600045781115,
+      "pixel_f1": 0.9845042455843643,
+      "pixel_iou": 0.9694813999009723,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(74)10X1X_1.jpg",
+      "pixel_precision": 0.9582156996823233,
+      "pixel_recall": 0.9686447383379727,
+      "pixel_f1": 0.963401995677224,
+      "pixel_iou": 0.9293882408220802,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(81)4X1X_1.jpg",
+      "pixel_precision": 0.968642570770741,
+      "pixel_recall": 0.9767661943838297,
+      "pixel_f1": 0.9726874212934181,
+      "pixel_iou": 0.9468271307629286,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(90)10X1X_1.jpg",
+      "pixel_precision": 0.9830219027837809,
+      "pixel_recall": 0.9824283748655291,
+      "pixel_f1": 0.9827250492076869,
+      "pixel_iou": 0.9660368108369161,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(69)10X1X_1.jpg",
+      "pixel_precision": 0.9853994228453389,
+      "pixel_recall": 0.9756021113717546,
+      "pixel_f1": 0.9804762930552542,
+      "pixel_iou": 0.9617003374972938,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(23)10X1X.jpg",
+      "pixel_precision": 0.9800885657878902,
+      "pixel_recall": 0.9772965470134745,
+      "pixel_f1": 0.9786905651295764,
+      "pixel_iou": 0.9582703651942133,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(67)10X1X_1.jpg",
+      "pixel_precision": 0.9896165655311115,
+      "pixel_recall": 0.9771764265906578,
+      "pixel_f1": 0.9833571535735264,
+      "pixel_iou": 0.9672592071345928,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(48)10X1X_1.jpg",
+      "pixel_precision": 0.9873058820175373,
+      "pixel_recall": 0.9831741802212124,
+      "pixel_f1": 0.9852356994440483,
+      "pixel_iou": 0.9709010249023092,
+      "antenna_count": 1,
+      "has_detection": true
+    },
+    {
+      "image_name": "(71)10X1X_1.jpg",
+      "pixel_precision": 0.9840558087897902,
+      "pixel_recall": 0.9696967323992027,
+      "pixel_f1": 0.9768235046810954,
+      "pixel_iou": 0.9546969747156264,
+      "antenna_count": 1,
+      "has_detection": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+Antenna Detection Model Evaluation Summary
+==================================================
+Evaluation Time: 2025-08-03 00:37:06
+Number of Images Evaluated: 246
+
+Pixel-level Metrics:
+  - Overall Precision: 0.714 (71.4%)
+  - Overall Recall: 0.975 (97.5%)
+  - F1 Score: 0.824
+  - Mean IoU: 0.715
+
+Instance-level Metrics:
+  - Detection Rate: 100.0%
+  - Images with Antenna: 246
+  - Detected Instances: 246
+  - Missed Instances: 0
+  - False Positive Instances: 0
+
+Antenna Count Distribution:
+  - No Antenna Detected: 0
+  - Single Antenna Detected: 0
+  - Multiple Antennae Detected: 246

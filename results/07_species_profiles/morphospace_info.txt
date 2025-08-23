@@ -1,0 +1,9 @@
+Morphospace analysis:
+- Total samples: 195
+- Number of genera: 49
+- Number of species: 124
+- Number of families: 12
+
+PC1 explains 55.6% of variance
+PC2 explains 29.3% of variance
+Cumulative: 84.9%

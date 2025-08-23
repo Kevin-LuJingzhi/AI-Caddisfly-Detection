@@ -1,0 +1,25 @@
+Component,Stage,Parameter,Value,Description
+FCA_Detector,Stage_1,Model_Architecture,Mask R-CNN,ResNet-50-FPN backbone
+FCA_Detector,Stage_1,Processing_Resolution,320px,Memory optimization
+FCA_Detector,Stage_1,Anchor_Aspect_Ratios,"[0.5, 1.0, 2.0]",Plate-like structure optimization
+FCA_Detector,Stage_1,NMS_Threshold,0.5,Non-maximum suppression
+FCA_Detector,Stage_1,Training_Images,267,All available images
+FCA_Detector,Stage_1,Warmup_Epochs,5,Learning rate warmup
+FCA_Detector,Stage_1,Schedule,Cosine-annealing,Learning rate decay
+AM_Segmenter,Stage_2,Model_Architecture,Mask R-CNN (Specialized),High-precision segmentation
+AM_Segmenter,Stage_2,Processing_Resolution,720px,ROI magnification
+AM_Segmenter,Stage_2,ROI_Margin,10-15%,Upper FCA region extraction
+AM_Segmenter,Stage_2,RoI_Align_Resolution,56×56,Fine morphological features
+AM_Segmenter,Stage_2,Anchor_Aspect_Ratios,"[0.125, 0.25, 0.5, 1, 2, 4, 8]",Complete morphological spectrum
+AM_Segmenter,Stage_2,Detection_Threshold,0.3,Maximize sensitivity
+AM_Segmenter,Stage_2,Loss_Weight_AM_Regions,3×,Higher weight for AM
+AM_Segmenter,Stage_2,Loss_Weight_Tip_Regions,2×,Additional boost for tips
+AM_Segmenter,Stage_2,Cross_Validation,5-fold,Rigorous evaluation
+Morphological_Enhancement,Processing,Structural_Elements,"3×1, 1×3, diagonal",Fill discontinuities
+Performance,Final,FCA_Precision,97.6%,Stage 1 performance
+Performance,Final,FCA_Recall,96.5%,Stage 1 performance
+Performance,Final,FCA_Mean_IoU,94.4%,Stage 1 performance
+Performance,Final,AM_Detection_Rate,100%,Stage 2 performance
+Performance,Final,AM_Pixel_Precision,71.4%,Stage 2 performance
+Performance,Final,AM_Pixel_Recall,97.5%,Stage 2 performance
+Performance,Final,AM_Mean_IoU,71.5%,Stage 2 performance

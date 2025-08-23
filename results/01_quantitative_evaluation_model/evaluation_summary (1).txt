@@ -1,0 +1,16 @@
+Two-Stage Detection Model Evaluation Summary
+==================================================
+Evaluation Time: 2025-08-02 18:18:05
+Number of Images Evaluated: 247
+
+Pixel-level Metrics:
+  - Overall Precision: 0.976 (97.6%)
+  - Overall Recall: 0.965 (96.5%)
+  - F1 Score: 0.971
+  - Mean IoU: 0.944
+
+Instance-level Metrics:
+  - Detection Rate: 100.0%
+  - Detected Instances: 247
+  - Missed Instances: 0
+  - False Positive Instances: 0

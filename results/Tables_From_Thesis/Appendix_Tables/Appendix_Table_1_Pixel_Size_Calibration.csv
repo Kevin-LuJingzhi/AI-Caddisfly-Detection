@@ -1,0 +1,8 @@
+Objective,Pixel_Size_um_per_px,Calibration_Method,Notes
+4×,1.625,Linear fit,Standard objective
+5×,1.3,Direct reading,Rare captures only
+6.4×,1.01562,Direct reading,Rare captures only  
+10×,0.65,Linear fit,Standard objective
+12.5×,0.52,Direct reading,Standard objective
+16×,0.40625,Direct reading,Standard objective
+20×,0.325,Direct reading,Standard objective

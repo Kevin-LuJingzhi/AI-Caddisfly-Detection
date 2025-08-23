@@ -1,0 +1,91 @@
+# YOLOv8 Best Configuration - B71
+# Caddisfly Larvae Detection Optimal Parameters
+# Date: 2025-06-19
+# Performance: mAP50: 0.995, mAP50-95: 0.957, Precision: 0.999, Recall: 1.000
+
+# Model Configuration
+model: yolov8s.pt                    # YOLOv8 small model
+task: detect                         # Detection task
+mode: train                          # Training mode
+
+# Training Parameters
+epochs: 100                          # Number of training epochs
+batch: 8                             # Batch size
+imgsz: 640                          # Input image size (was 320 in paper, but B71 used 640)
+patience: 50                         # Early stopping patience
+save: true                          # Save checkpoints
+save_period: -1                     # Save every epoch
+cache: true                         # Cache images for faster training
+device: 0                           # GPU device (0 for cuda:0)
+workers: 8                          # Number of dataloader workers
+project: runs/train                 # Project directory
+name: B71_best                      # Experiment name
+exist_ok: false                     # Overwrite existing experiment
+pretrained: true                    # Use pretrained weights
+verbose: true                       # Verbose output
+seed: 42                            # Random seed for reproducibility
+
+# Optimizer Settings
+optimizer: AdamW                     # AdamW optimizer (best for this task)
+lr0: 0.001                          # Initial learning rate (lower than default)
+lrf: 0.01                           # Final learning rate factor
+momentum: 0.95                       # SGD momentum/Adam beta1
+weight_decay: 0.0005                # Weight decay for regularization
+
+# Data Augmentation Parameters (Optimized for Caddisfly)
+hsv_h: 0.015                        # HSV hue augmentation (±1.5%)
+hsv_s: 0.7                          # HSV saturation augmentation (±70%)
+hsv_v: 0.4                          # HSV value augmentation (±40%)
+degrees: 10.0                       # Rotation augmentation (±10°, reduced from default)
+translate: 0.1                      # Translation augmentation (±10%)
+scale: 0.5                          # Scale augmentation (±50%)
+shear: 0.0                          # Shear augmentation (disabled)
+perspective: 0.0                    # Perspective augmentation (disabled)
+flipud: 0.5                         # Vertical flip probability (50%)
+fliplr: 0.5                         # Horizontal flip probability (50%)
+mosaic: 0.5                         # Mosaic augmentation (reduced to 50%)
+mixup: 0.0                          # MixUp augmentation (disabled for fine details)
+copy_paste: 0.0                     # Copy-paste augmentation (disabled)
+crop_fraction: 1.0                  # No random cropping (preserve antenna)
+
+# Advanced Training Options
+amp: true                           # Automatic Mixed Precision training
+close_mosaic: 10                    # Disable mosaic for last 10 epochs
+resume: false                       # Resume from checkpoint
+fraction: 1.0                       # Dataset fraction to use
+profile: false                      # Profile ONNX/TensorRT speeds
+freeze: null                        # Freeze layers
+multi_scale: false                  # Multi-scale training
+overlap_mask: true                  # Masks overlap for NMS
+mask_ratio: 4                       # Mask downsample ratio
+dropout: 0.0                        # Dropout rate
+val: true                           # Run validation
+
+# Loss Settings
+box: 7.5                            # Box loss gain
+cls: 0.5                            # Classification loss gain
+dfl: 1.5                            # Distribution focal loss gain
+
+# Prediction Settings
+conf: 0.25                          # Confidence threshold
+iou: 0.7                            # IoU threshold for NMS
+max_det: 300                        # Maximum detections per image
+agnostic_nms: false                 # Class-agnostic NMS
+retina_masks: false                 # Use high-res segmentation masks
+
+# Performance Metrics (B71 Results)
+# Final epoch (100) performance:
+# mAP50: 0.995
+# mAP50-95: 0.95673
+# Precision: 0.99873
+# Recall: 1.0
+# Box Loss: 0.33586
+# Classification Loss: 0.22654
+# DFL Loss: 0.8879
+
+# Notes:
+# - This configuration achieved exceptional results for caddisfly detection
+# - Image size was increased from 320 to 640 for better small object detection
+# - AdamW optimizer performed better than SGD for this task
+# - Reduced data augmentation to preserve fine details (antenna)
+# - Lower learning rate (0.001) for stable convergence

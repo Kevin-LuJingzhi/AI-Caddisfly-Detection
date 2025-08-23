@@ -1,0 +1,11 @@
+Parameter,Search_Space_Values,B71_Optimal_Value,Notes
+Model_Architecture,"yolov8n.pt, yolov8s.pt",yolov8s.pt,11.2M vs 3.2M parameters
+Initial_Learning_Rate,"0.005, 0.01",0.005,Lower learning rate for stability
+Momentum,"0.937, 0.95",0.95,Higher momentum for convergence
+Optimizer,"SGD, Adam, AdamW",AdamW,Adaptive learning rate benefits
+Input_Image_Size,"320, 480",320,Memory optimization
+Training_Epochs,"100, 150",150,Extended training for convergence
+Batch_Size,8,8,Fixed for GPU memory optimization
+Total_Combinations,96,,2×2×2×3×2×2 grid space
+GPU_Hours,6-7,,Tesla V100 instances
+Checkpoint_Resumption,Yes,,Skip completed experiments

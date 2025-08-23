@@ -1,0 +1,4 @@
+Calibration Scenario,KW p-value (genus),-log₁₀(p),Significance,LDA Accuracy (%),Accuracy Change
+Low (Lower 95% CI),3.4 × 10⁻⁹,8.47,***,34.9,-7.2
+Mid (Point Estimate),3.8 × 10⁻⁹,8.42,***,42.1,Reference
+High (Upper 95% CI),9.0 × 10⁻³,2.05,**,38.5,-3.6

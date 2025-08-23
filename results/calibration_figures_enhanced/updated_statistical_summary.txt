@@ -1,0 +1,53 @@
+============================================================
+UPDATED CALIBRATION STATISTICAL SUMMARY
+============================================================
+
+Analysis Date: 2025-07-26 15:54:07
+
+Total matched samples: 124
+
+Overall Performance:
+- Mean Absolute Error (MAE): 0.068 mm
+- Root Mean Square Error (RMSE): 0.101 mm
+- Mean residual: 0.0012 mm
+- Residual SD: 0.1009 mm
+- Correlation: 0.851
+
+Performance by Magnification:
+
+4.0× (n=24):
+  - MAE: 0.090 mm
+  - RMSE: 0.131 mm
+  - Median residual: 0.0046 mm
+
+5.0× (n=1):
+  - MAE: 0.081 mm
+  - RMSE: 0.081 mm
+  - Median residual: -0.0810 mm
+
+6.4× (n=1):
+  - MAE: 0.008 mm
+  - RMSE: 0.008 mm
+  - Median residual: 0.0076 mm
+
+10.0× (n=88):
+  - MAE: 0.068 mm
+  - RMSE: 0.097 mm
+  - Median residual: 0.0141 mm
+
+12.5× (n=10):
+  - MAE: 0.029 mm
+  - RMSE: 0.040 mm
+  - Median residual: -0.0105 mm
+
+Top Genera by Sample Size:
+  - Limnephilus: n=63, MAE=0.071 mm
+  - Potamophylax: n=10, MAE=0.098 mm
+  - Stenophylax: n=6, MAE=0.088 mm
+  - Anabolia: n=6, MAE=0.028 mm
+  - Chaetopteryx: n=6, MAE=0.070 mm
+  - Halesus: n=4, MAE=0.055 mm
+  - Allogamus: n=3, MAE=0.059 mm
+  - Drusus: n=3, MAE=0.069 mm
+  - Melampophylax: n=3, MAE=0.079 mm
+  - Mesophylax: n=3, MAE=0.022 mm

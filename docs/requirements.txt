@@ -1,0 +1,92 @@
+# Caddisfly Larvae Detection System - Requirements
+# MSc Thesis Project by Lu Jingzhi
+# Institution: Natural History Museum & Imperial College London
+
+# Core Deep Learning Frameworks
+torch>=1.12.0
+torchvision>=0.13.0
+detectron2>=0.6
+
+# YOLO Implementation
+ultralytics>=8.0.0
+
+# Computer Vision and Image Processing
+opencv-python>=4.6.0
+opencv-contrib-python>=4.6.0
+PIL>=8.3.0
+scikit-image>=0.19.0
+
+# Segment Anything Model
+segment-anything>=1.0
+
+# Scientific Computing and Analysis
+numpy>=1.21.0
+scipy>=1.8.0
+pandas>=1.4.0
+scikit-learn>=1.1.0
+
+# Statistical Analysis
+statsmodels>=0.13.0
+pingouin>=0.5.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# Annotation and Data Processing
+labelme>=4.6.0
+pycocotools>=2.0.4
+
+# Morphometric Analysis
+shapely>=1.8.0
+regionprops>=0.1.0
+
+# Configuration and Utilities
+pyyaml>=6.0
+tqdm>=4.64.0
+argparse
+pathlib
+json5>=0.9.0
+
+# Jupyter and Development
+jupyter>=1.0.0
+ipython>=8.0.0
+notebook>=6.4.0
+
+# AWS and Cloud Computing (Optional)
+# boto3>=1.24.0
+# sagemaker>=2.0.0
+
+# GPU Memory Management
+GPUtil>=1.4.0
+
+# Image Format Support
+imageio>=2.19.0
+tifffile>=2022.5.0
+
+# Progress Bars and Logging
+rich>=12.0.0
+loguru>=0.6.0
+
+# Development and Testing
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0
+
+# Documentation
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
+
+# Note: Install detectron2 separately using:
+# python -m pip install 'git+https://github.com/facebookresearch/detectron2.git'
+# 
+# For CUDA support, ensure appropriate CUDA version compatibility:
+# - PyTorch: Install with CUDA support
+# - CUDA Toolkit 11.3+ recommended
+#
+# System Requirements:
+# - Python 3.8+
+# - CUDA-capable GPU (8GB+ VRAM recommended)  
+# - 16GB+ RAM
+# - 50GB+ free disk space for datasets and models

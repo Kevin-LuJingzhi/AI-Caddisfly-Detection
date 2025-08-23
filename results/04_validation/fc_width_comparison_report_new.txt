@@ -1,0 +1,80 @@
+============================================================
+FC WIDTH COMPARISON REPORT - NEW CALIBRATION
+============================================================
+
+Analysis Date: 2025-07-26 00:58:06
+
+## OVERALL STATISTICS
+Total matched samples: 124
+Mean calibrated FC width: 0.931 mm
+Mean Malcolm FC width: 0.929 mm
+Mean difference: 0.001 mm
+Mean absolute error (MAE): 0.068 mm
+Root mean square error (RMSE): 0.101 mm
+Mean percent difference: 1.0%
+
+Pearson correlation: 0.851
+
+## BY MAGNIFICATION
+
+4.0x (n=24):
+  MAE: 0.090 mm
+  Mean difference: 0.018 mm
+
+5.0x (n=1):
+  MAE: 0.081 mm
+  Mean difference: -0.081 mm
+
+6.4x (n=1):
+  MAE: 0.008 mm
+  Mean difference: 0.008 mm
+
+10.0x (n=88):
+  MAE: 0.068 mm
+  Mean difference: -0.000 mm
+
+12.5x (n=10):
+  MAE: 0.029 mm
+  Mean difference: -0.018 mm
+
+## BY GENUS
+
+Allogamus (n=3):
+  Mean difference: 0.059 mm
+  MAE: 0.059 mm
+
+Anabolia (n=6):
+  Mean difference: -0.009 mm
+  MAE: 0.028 mm
+
+Chaetopteryx (n=6):
+  Mean difference: 0.031 mm
+  MAE: 0.070 mm
+
+Drusus (n=3):
+  Mean difference: 0.055 mm
+  MAE: 0.069 mm
+
+Halesus (n=4):
+  Mean difference: 0.005 mm
+  MAE: 0.055 mm
+
+Limnephilus (n=63):
+  Mean difference: -0.005 mm
+  MAE: 0.071 mm
+
+Melampophylax (n=3):
+  Mean difference: 0.079 mm
+  MAE: 0.079 mm
+
+Mesophylax (n=3):
+  Mean difference: 0.017 mm
+  MAE: 0.022 mm
+
+Potamophylax (n=10):
+  Mean difference: -0.097 mm
+  MAE: 0.098 mm
+
+Stenophylax (n=6):
+  Mean difference: 0.026 mm
+  MAE: 0.088 mm

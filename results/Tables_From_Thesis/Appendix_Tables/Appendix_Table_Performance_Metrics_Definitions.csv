@@ -1,0 +1,13 @@
+Metric_Category,Metric_Name,Formula,Description,Level
+Pixel_Level,Precision,TP / (TP + FP),Proportion of correctly predicted positive pixels,Pixel
+Pixel_Level,Recall,TP / (TP + FN),Proportion of actual positive pixels correctly identified,Pixel
+Pixel_Level,F1_Score,2 × (Precision × Recall) / (Precision + Recall),Harmonic mean of precision and recall,Pixel
+Pixel_Level,IoU,TP / (TP + FP + FN),Intersection over Union (Jaccard Index),Pixel
+Instance_Level,Detection_Rate,Detected_Instances / Total_Instances,Proportion of instances successfully detected,Instance
+Instance_Level,Mean_IoU,Average(IoU_per_instance),Average IoU across all instances,Instance
+Instance_Level,AP50,Average_Precision_at_IoU_0.5,Precision averaged over IoU threshold 0.5,Instance
+Instance_Level,AP75,Average_Precision_at_IoU_0.75,Precision averaged over IoU threshold 0.75,Instance
+Speed_Metrics,Inference_Time,Time_per_image_seconds,Processing time per image,System
+Speed_Metrics,Throughput,Images_per_second,Number of images processed per second,System
+Specialized,AM_Detection_Rate,AM_Instances_Detected / Total_AM_Instances,Anterior margin specific detection rate,Instance
+Specialized,FCA_Detection_Rate,FCA_Instances_Detected / Total_FCA_Instances,Frontoclypeal apotome specific detection rate,Instance

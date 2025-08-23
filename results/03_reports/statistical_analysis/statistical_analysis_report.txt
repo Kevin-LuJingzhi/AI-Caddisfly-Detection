@@ -1,0 +1,34 @@
+============================================================
+STATISTICAL ANALYSIS REPORT
+============================================================
+
+Analysis Date: 2025-07-26 00:05:55
+
+## DATASET OVERVIEW
+Total samples: 195
+Number of species: 124
+Number of genera: 49
+Number of families: 12
+
+## SIGNIFICANT FINDINGS
+
+GENUS level:
+  - fc_width_mm_final: p = 0.0000, η² = 0.391
+  - circularity: p = 0.0019, η² = 0.151
+  - eccentricity: p = 0.0000, η² = 0.408
+  - solidity: p = 0.0000, η² = 0.283
+  - extent: p = 0.0000, η² = 0.261
+  - normalized_minor_axis: p = 0.0000, η² = 0.408
+
+SPECIES level:
+  - fc_width_mm_final: p = 0.0006, η² = 0.621
+  - circularity: p = 0.0113, η² = 0.388
+  - eccentricity: p = 0.0002, η² = 0.702
+  - normalized_minor_axis: p = 0.0002, η² = 0.702
+
+FAMILY level:
+  - fc_width_mm_final: p = 0.0000, η² = 0.357
+  - eccentricity: p = 0.0000, η² = 0.330
+  - solidity: p = 0.0000, η² = 0.274
+  - extent: p = 0.0000, η² = 0.198
+  - normalized_minor_axis: p = 0.0000, η² = 0.330

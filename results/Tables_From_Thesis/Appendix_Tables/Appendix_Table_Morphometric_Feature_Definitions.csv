@@ -1,0 +1,7 @@
+Feature_Name,Formula,Range,Units,Scale_Invariant,Rotation_Invariant,Description
+FC_Width,Euclidean_distance_between_AM_endpoints,0.439-1.117,mm,No,Yes,Calibrated frontoclypeal apotome width
+Circularity,4π × Area / Perimeter²,0-1,Dimensionless,Yes,Yes,Measure of how closely shape resembles a perfect circle
+Eccentricity,Distance_between_foci / Major_axis_length,0-1,Dimensionless,Yes,Yes,Measure of elongation (0=circle 1=line)
+Solidity,Area / Convex_hull_area,0-1,Dimensionless,Yes,Yes,Measure of concavity (1=perfectly convex)
+Extent,Area / Bounding_box_area,0-1,Dimensionless,Yes,Yes,Proportion of bounding box filled by shape
+Normalized_Minor_Axis,Minor_axis / Major_axis,0-1,Dimensionless,Yes,Yes,Aspect ratio (b/a) capturing width-to-length ratio

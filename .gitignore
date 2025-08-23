@@ -1,0 +1,64 @@
+# Large model files - provide download links instead (updated paths)
+models/*.pth
+models/*.pt
+models/weights/*.pth
+models/weights/*.pt
+*.pth
+*.pt
+
+# Large dataset files - keep only samples (updated paths)
+data/raw_images/*.jpg
+data/raw_images/*.JPG  
+data/raw_images/*.png
+data/raw_images/*.PNG
+data/output_masks/*.png
+
+# Keep only sample images
+!data/sample_images/*.jpg
+!data/sample_images/*.JPG
+!data/sample_images/*.png
+!data/sample_images/README.md
+
+# Temporary files
+*.tmp
+*.log
+*~
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Large thesis files (updated paths)
+thesis/**/*.pdf
+thesis/**/*.docx
+thesis/**/*.pptx
+
+# Large Excel and data files
+*.xlsx
+**/*.xlsx
+
+# Keep README files
+!**/README.md
+
+# Windows specific
+desktop.ini
+$RECYCLE.BIN/
+
+# Mac specific  
+.DS_Store
+.AppleDouble
+.LSOverride

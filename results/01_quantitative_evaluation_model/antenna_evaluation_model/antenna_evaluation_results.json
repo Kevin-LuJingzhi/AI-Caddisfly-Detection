@@ -1,0 +1,240 @@
+{
+  "timestamp": "2025-08-03 00:37:06",
+  "evaluation_type": "antenna_detection",
+  "summary": {
+    "total_images": 246,
+    "overall_precision": 0.7138864199787168,
+    "overall_recall": 0.9745026967776982,
+    "overall_f1": 0.8240804617347018,
+    "overall_accuracy": 0.7810227293260777,
+    "mean_precision": 0.7303563401356862,
+    "mean_recall": 0.9739806712266215,
+    "mean_f1": 0.8263419128293853,
+    "mean_iou": 0.7152154876007317,
+    "std_precision": 0.1407275937643317,
+    "std_recall": 0.030989701048032996,
+    "std_f1": 0.09777903200893434,
+    "std_iou": 0.13484345178398902
+  },
+  "pixel_metrics": {
+    "tp": 114871431,
+    "fp": 46038523,
+    "fn": 3005545,
+    "tn": 60053262
+  },
+  "instance_metrics": {
+    "detected": 246,
+    "missed": 0,
+    "false_positive": 0,
+    "total_with_antenna": 246,
+    "detection_rate": 100.0
+  },
+  "antenna_specific_metrics": {
+    "multiple_antennae_detected": 246,
+    "single_antenna_detected": 0,
+    "no_antenna_detected": 0,
+    "antenna_count_accuracy": []
+  },
+  "per_image_results": [
+    {
+      "image_name": "2025-06-04 14-20-39 (A,R8,S4)4X1X_1_antenna.jpg",
+      "pixel_precision": 0.5105152202615857,
+      "pixel_recall": 0.9844009339747377,
+      "pixel_f1": 0.6723476205801682,
+      "pixel_iou": 0.5064184202147675,
+      "antenna_count": 4,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(149)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.8482078646575508,
+      "pixel_recall": 0.9881100890471824,
+      "pixel_f1": 0.9128296621904696,
+      "pixel_iou": 0.8396381233410685,
+      "antenna_count": 4,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(86)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.6275699257341562,
+      "pixel_recall": 0.9921467874123606,
+      "pixel_f1": 0.7688276358946649,
+      "pixel_iou": 0.6244679123002849,
+      "antenna_count": 4,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(181)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.9238418980684486,
+      "pixel_recall": 0.9881530208822492,
+      "pixel_f1": 0.9549158874281174,
+      "pixel_iou": 0.9137215616818944,
+      "antenna_count": 3,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(12)10X1X_antenna.jpg",
+      "pixel_precision": 0.7690292399498413,
+      "pixel_recall": 0.977001929916703,
+      "pixel_f1": 0.8606295976386242,
+      "pixel_iou": 0.755355410194039,
+      "antenna_count": 4,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(195)10x1X_1_antenna.jpg",
+      "pixel_precision": 0.9083841652812372,
+      "pixel_recall": 0.878744519865844,
+      "pixel_f1": 0.8933185548505714,
+      "pixel_iou": 0.8072047821583853,
+      "antenna_count": 5,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(187)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.7012573800054347,
+      "pixel_recall": 0.9808241139358592,
+      "pixel_f1": 0.8178083533553432,
+      "pixel_iou": 0.6917730772979822,
+      "antenna_count": 5,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "Molanna submarginalis_10x1x_2ver2_antenna.jpg",
+      "pixel_precision": 0.4043711007459015,
+      "pixel_recall": 0.9708139216223622,
+      "pixel_f1": 0.5709327657304183,
+      "pixel_iou": 0.3995142789920803,
+      "antenna_count": 7,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(2)10X1X_antenna.jpg",
+      "pixel_precision": 0.6573146758079739,
+      "pixel_recall": 0.9817550035880122,
+      "pixel_f1": 0.7874246958727443,
+      "pixel_iou": 0.6493820987385925,
+      "antenna_count": 3,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(84)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.5292451818121893,
+      "pixel_recall": 0.9789397934861348,
+      "pixel_f1": 0.6870499010033895,
+      "pixel_iou": 0.5232871390378432,
+      "antenna_count": 4,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(132)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.8294182804323746,
+      "pixel_recall": 0.9926970593949646,
+      "pixel_f1": 0.9037420079803145,
+      "pixel_iou": 0.8243880679175801,
+      "antenna_count": 4,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(55)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.6263611631359494,
+      "pixel_recall": 0.9917968252063916,
+      "pixel_f1": 0.7678150310492303,
+      "pixel_iou": 0.6231329308480693,
+      "antenna_count": 7,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(4)10X1X_antenna.jpg",
+      "pixel_precision": 0.651806681423064,
+      "pixel_recall": 0.9616554134424485,
+      "pixel_f1": 0.7769794229478865,
+      "pixel_iou": 0.6352954623385529,
+      "antenna_count": 4,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(75)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.644433033157502,
+      "pixel_recall": 0.98712700045975,
+      "pixel_f1": 0.7797901810668834,
+      "pixel_iou": 0.6390623718703462,
+      "antenna_count": 8,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "Limnephilus_picturatus_10x1.25xver1_antenna.jpg",
+      "pixel_precision": 0.47318906837346336,
+      "pixel_recall": 0.9767890562427473,
+      "pixel_f1": 0.6375350023204518,
+      "pixel_iou": 0.467927618989299,
+      "antenna_count": 5,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(29)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.9138859845013274,
+      "pixel_recall": 0.9899302739636642,
+      "pixel_f1": 0.9503894075769475,
+      "pixel_iou": 0.9054685751436153,
+      "antenna_count": 4,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(70)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.6760626391895744,
+      "pixel_recall": 0.9738106757630337,
+      "pixel_f1": 0.7980697785226625,
+      "pixel_iou": 0.663990108794939,
+      "antenna_count": 4,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(19)4X1X_antenna.jpg",
+      "pixel_precision": 0.590545785615027,
+      "pixel_recall": 0.9891327902403788,
+      "pixel_f1": 0.7395532352191067,
+      "pixel_iou": 0.5867389689779284,
+      "antenna_count": 5,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(147)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.628531078266817,
+      "pixel_recall": 0.9919561081654066,
+      "pixel_f1": 0.7694911104249388,
+      "pixel_iou": 0.6253438044569282,
+      "antenna_count": 5,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    },
+    {
+      "image_name": "(179)10X1X_1_antenna.jpg",
+      "pixel_precision": 0.8478613692985818,
+      "pixel_recall": 0.9801881828378359,
+      "pixel_f1": 0.9092354131209659,
+      "pixel_iou": 0.8335762125561198,
+      "antenna_count": 5,
+      "has_gt_antenna": true,
+      "has_pred_antenna": true
+    }
+  ]
+}
